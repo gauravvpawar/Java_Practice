@@ -24,6 +24,7 @@ public class _01_ArrayList_vs_LinkedList
         System.out.println(al);
 
         // in arraylist we can fetch element through index we have get method
+        // arraylist and linked list object we can fetch through index by get method
         for(int i = 0;i<al.size();i++)
         {
             System.out.println(al.get(i));

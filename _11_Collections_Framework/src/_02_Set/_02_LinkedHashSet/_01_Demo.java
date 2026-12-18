@@ -9,6 +9,7 @@ public class _01_Demo
     public static void main(String[] args) {
         /*
         Linked hash set -> it follow the insertion of element
+        -- linked HashSet follow doubly linked list and hashtable data structure
         - only one null value is can valid in linkedHashSet
         - you can enter Heterogeneous type of data normally
         - by the generics we can specify which data we can store

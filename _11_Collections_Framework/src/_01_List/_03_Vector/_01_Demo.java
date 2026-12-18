@@ -7,7 +7,7 @@ public class _01_Demo
 {
     public static void main(String[] args) {
         /*
-        Vector is legacy classs
+        Vector is legacy class
         - it is had since 1.0 after the  collection they are add in list
         - it is synchronised class it is thread safe
         - it is slower as compared array list

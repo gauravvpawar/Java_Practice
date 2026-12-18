@@ -11,6 +11,7 @@ public class _01_Demo
         - it is thread safe
         - it is synchronised class method i.e it is slower
         - it follow last in first out operation
+        - stack follow LIFO (Last In First out)
          */
 
         Stack s1 = new Stack();
@@ -28,6 +29,12 @@ public class _01_Demo
         }
         s1.pop();
 
+        System.out.println(s1);
+        System.out.println(s1.peek());
+        Object num = s1.pop();
+        System.out.println(num);
+
+        System.out.println(s1.empty());
         System.out.println(s1);
     }
 }

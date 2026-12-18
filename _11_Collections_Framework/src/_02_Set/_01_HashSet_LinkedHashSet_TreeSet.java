@@ -13,6 +13,8 @@ public class _01_HashSet_LinkedHashSet_TreeSet
         // if you add duplicate value it just update the value
         // only single null value can allow to store in hashset
         // hashSet does not maintain the insertion order
+        // hashset behind work is hashmap
+        // only single null value can store in hashset
         HashSet<Integer> hs = new HashSet<>();
         hs.add(100);
         hs.add(200);
@@ -27,7 +29,7 @@ public class _01_HashSet_LinkedHashSet_TreeSet
 
         // LinkedHashSet
         // in linkedHashset it follow hashtable and doubly linkedList
-        // LinkedHashSet follow insertion order
+        // LinkedHashSet maintain insertion order
         // only single null value can store in it
         LinkedHashSet<Integer> lh = new LinkedHashSet<>();
         lh.add(11);
