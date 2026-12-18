@@ -8,8 +8,16 @@ public class _01_Demo
         /*
         hashmap does not follow the insertion order of element
         - it does not contain duplicate keys
+        -- default size of hashmap bucket is 16
+        -- in hashMap we have array of buckets
+        -- hashmap it worked on hashtable
+        -- hashmap we have hashMethod and hashMethod we get value of key
+        -- hashKey % arr
+        -- hashKey % 16 == idx store in buckets
+        -- if the idx found equal for two key it get use of hashCollision
+        -- it use linkedList of collied key
          */
-        HashMap hs = new HashMap();
+        HashMap<Integer , String> hs = new HashMap<>();
         hs.put(1 , "Java");
         hs.put(2 , "DBMS");
         hs.put(3 , "C");
@@ -54,5 +62,21 @@ public class _01_Demo
             Map.Entry me = (Map.Entry)i4.next();
             System.out.println(me.getKey() + " : " + me.getValue());
         }
+
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the key");
+        Integer num = sc.nextInt();
+
+        Set set = hs.entrySet();
+        Iterator i = set.iterator();
+        while (i.hasNext())
+        {
+            Map.Entry entry = (Map.Entry) i.next();
+            if(num == entry.getKey()) // for the get of key it took O(1) constant time
+            {
+                System.out.println("Num value : " + entry.getValue());
+            }
+        }
+        System.out.println("done");
     }
 }
