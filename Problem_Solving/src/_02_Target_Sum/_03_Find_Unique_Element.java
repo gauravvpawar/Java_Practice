@@ -23,7 +23,8 @@ public class _03_Find_Unique_Element
             arr[i] = sc.nextInt();
         }
 
-        System.out.println(findUnique(arr));
+//        System.out.println(findUnique(arr));
+        System.out.println(findUniqueII(arr));
 
     }
 
@@ -53,4 +54,25 @@ public class _03_Find_Unique_Element
 
         return unique;
     }
+
+    public static int findUniqueII(int arr[])
+    {
+        int uniqueOccur = -1;
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i + 1; j < arr.length; j++) {
+                if (arr[i] == arr[j]) {
+                    arr[i] = -1;
+                    arr[j] = -1;
+                }
+            }
+        }
+
+        for(int i = 0; i < arr.length; i++) {
+            if (arr[i] > -1) {
+                uniqueOccur = arr[i];
+            }
+        }
+        return uniqueOccur;
+    }
+
 }

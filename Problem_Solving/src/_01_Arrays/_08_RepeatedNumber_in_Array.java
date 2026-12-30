@@ -27,20 +27,17 @@ public class _08_RepeatedNumber_in_Array
 
     public static int findFirstRepetitive(int arr[])
     {
-        int firstRepeat = 0;
-
         for(int i = 0;i<arr.length;i++)
         {
             for(int j = i+1;j< arr.length;j++)
             {
                 if(arr[i] == arr[j])
                 {
-                    firstRepeat = arr[i];
-                    break;
+                    return arr[i];
                 }
             }
         }
 
-        return firstRepeat;
+        return -1;
     }
 }

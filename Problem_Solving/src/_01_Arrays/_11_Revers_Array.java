@@ -21,6 +21,15 @@ public class _11_Revers_Array
         swap(a, b);
         System.out.println(a);
         System.out.println(b);
+
+        // to swap the array
+        int arr[] = {1 , 2 , 3 ,4 ,5};
+        System.out.println("Before Swap");
+        System.out.println(Arrays.toString(arr));
+
+        swapArray(arr);
+        System.out.println("After Swap : ");
+        System.out.println(Arrays.toString(arr));
     }
 
     public static void swap(int a , int b)
@@ -28,5 +37,21 @@ public class _11_Revers_Array
         int temp = a;
         a = b;
         b = temp;
+    }
+
+    public static void swapArray(int arr[])
+    {
+        int n = arr.length;
+
+        int start = 0 , end = n-1;
+        while (start < end)
+        {
+            int temp = arr[start];
+            arr[start] = arr[end];
+            arr[end] = temp;
+
+            start++;
+            end--;
+        }
     }
 }

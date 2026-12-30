@@ -20,6 +20,9 @@ public class _02_Rotate_By_90_Degree
         printArray(arr);
 
         ArrayRotate(arr);
+
+        // after rotate
+        printArray(arr);
     }
 
     public static void ArrayRotate(int arr[][])
