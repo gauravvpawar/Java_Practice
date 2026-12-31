@@ -9,6 +9,9 @@ public class _05_Valid_Palindrome
         System.out.println(obj.makePalindrome(s));
 
         System.out.println(obj.isPalindrome(s));
+
+        String test = "madam";
+        System.out.println(checkPalindrome(test));
     }
 
     public boolean makePalindrome(String s) {
@@ -39,6 +42,26 @@ public class _05_Valid_Palindrome
             {
                 return false;
             }
+            i++;
+            j--;
+        }
+
+        return true;
+    }
+
+    public static boolean checkPalindrome(String str)
+    {
+        int i = 0 , j = str.length()-1;
+        while (i < j)
+        {
+            char leftChar = str.charAt(i);
+            char rightChar = str.charAt(j);
+
+            if(leftChar != rightChar)
+            {
+                return false;
+            }
+
             i++;
             j--;
         }
